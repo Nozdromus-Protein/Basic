@@ -1,6 +1,6 @@
 # FitFlow
 
-Zaawansowana aplikacja mobilna do śledzenia treningów i diety, zbudowana w React Native, Expo i TypeScript.
+Zaawansowana aplikacja mobilna i webowa do śledzenia treningów i diety, zbudowana w React Native, Expo i TypeScript.
 
 ## Funkcje
 
@@ -10,7 +10,8 @@ Zaawansowana aplikacja mobilna do śledzenia treningów i diety, zbudowana w Rea
 - katalog posiłków z kaloriami i makroskładnikami,
 - własne cele kaloryczne i białkowe,
 - lokalny zapis danych przez AsyncStorage,
-- ciemny interfejs z nawigacją między czterema ekranami.
+- ciemny interfejs z nawigacją między czterema ekranami,
+- wersja web działająca w przeglądarce.
 
 ## Uruchomienie
 
@@ -25,6 +26,14 @@ Można również uruchomić projekt na Androidzie lub iOS-ie:
 npm run android
 npm run ios
 ```
+
+## Wersja web
+
+```bash
+npm run web
+```
+
+Expo wyświetli lokalny adres do otwarcia aplikacji w przeglądarce.
 
 ## Sprawdzanie typów
 
