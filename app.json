@@ -9,8 +9,15 @@
     "ios": {
       "supportsTablet": true
     },
+    "android": {
+      "package": "com.nozdromus.fitflow",
+      "versionCode": 1
+    },
     "web": {
       "bundler": "metro"
-    }
+    },
+    "plugins": [
+      "expo-asset"
+    ]
   }
 }
